@@ -256,13 +256,28 @@
   "event-42112a48-ac72-46da-ba99-f1bcb89422ea": {
     "experiences": [
       {
-        "period": "",
+        "period": "2019 - Present",
         "position": "Associate Professor",
-        "university": "",
-        "country": ""
+        "university": "Chengdu University of Technology",
+        "country": "China"
+      },
+      {
+        "period": "2020 - 2022",
+        "position": "Postdoctoral Researcher",
+        "university": "Shanghai Jiao Tong University",
+        "country": "China"
+      },
+      {
+        "period": "2016 - 2019",
+        "position": "PhD Student in Mathematics",
+        "university": "Sichuan University",
+        "country": "China"
       }
     ],
-    "interests": []
+    "interests": [
+      "Research and Applications of Mathematical Theory of Partial Differential Equations",
+      "Research and Applications of Statistical Methods in Mathematics"
+    ]
   },
   "event-9e738e57-9e13-4aef-a774-70740f687670": {
     "experiences": [
