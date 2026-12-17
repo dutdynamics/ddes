@@ -382,5 +382,37 @@
       }
     ],
     "interests": []
+  },
+  "event-ba81e8a1-c3d2-4f42-a216-1617479cfbe1": {
+    "experiences": [
+      {
+        "period": "2023.04 – Present",
+        "position": "Assistant Professor",
+        "university": "Xiamen University",
+        "country": "China"
+      },
+      {
+        "period": "2021.07 – 2023.12",
+        "position": "Postdoctoral Researcher",
+        "university": "Huazhong University of Science and Technology",
+        "country": "China"
+      },
+      {
+        "period": "2015.09 – 2021.06",
+        "position": "PhD Student in Statistics",
+        "university": "Wuhan University",
+        "country": "China"
+      },
+      {
+        "period": "2011.09 – 2015.06",
+        "position": "B.Sc. in Statistics",
+        "university": "Wuhan University of Technology",
+        "country": "China"
+      }
+    ],
+    "interests": [
+      "Stochastic Analysis",
+      "Singular Stochastic Differential Equations"
+    ]
   }
 }
