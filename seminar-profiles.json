@@ -414,5 +414,44 @@
       "Stochastic Analysis",
       "Singular Stochastic Differential Equations"
     ]
+  },
+  "event-95cb8569-0c46-4a86-aee0-4ac313b44948": {
+    "experiences": [
+      {
+        "period": "2023 - Present",
+        "position": "Professor",
+        "university": "Dalian University of Technology",
+        "country": "China"
+      },
+      {
+        "period": "2019 - 2022",
+        "position": "Associate Professor",
+        "university": "Dalian University of Technology",
+        "country": "China"
+      },
+      {
+        "period": "2017 - 2019",
+        "position": "Postdoctoral Researcher",
+        "university": "City University of Hong Kong",
+        "country": "China"
+      },
+      {
+        "period": "2012 - 2017",
+        "position": "PhD Student in Materials Physics and Chemistry",
+        "university": "Beihang University",
+        "country": "China"
+      },
+      {
+        "period": "2008 - 2012",
+        "position": "B.Eng. in Inorganic Non-metallic Materials Engineering",
+        "university": "Harbin University of Science and Technology",
+        "country": "China"
+      }
+    ],
+    "interests": [
+      "Controllable Fluid Transport",
+      "Design and Fabrication of Bio-inspired Functional Surfaces",
+      "Droplet-driven Smart Response / Droplet-actuated Smart Response"
+    ]
   }
 }
