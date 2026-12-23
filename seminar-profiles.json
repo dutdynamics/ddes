@@ -453,5 +453,28 @@
       "Design and Fabrication of Bio-inspired Functional Surfaces",
       "Droplet-driven Smart Response / Droplet-actuated Smart Response"
     ]
+  },
+  "event-5ab02da1-06e0-44e1-88c9-bb6ffd53cbb0": {
+    "experiences": [
+      {
+        "period": "2025.09 –Present",
+        "position": "PhD Student in Mathematics",
+        "university": "Northeastern University",
+        "country": "China"
+      },
+      {
+        "period": "2022.09-2025.06",
+        "position": "M.Sc. in Mathematics",
+        "university": "Qingdao University",
+        "country": "China"
+      },
+      {
+        "period": "2018.09-2022.06",
+        "position": "B.Sc. in Mathematics",
+        "university": "Nanjing University of Information Science and Technology",
+        "country": "China"
+      }
+    ],
+    "interests": []
   }
 }
